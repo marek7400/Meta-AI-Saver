@@ -1,6 +1,6 @@
 # Meta AI Saver
 
-**English** | [Polski](README.pl.md)
+**English** | [Polski](README-Pl.md)
 
 A Tampermonkey userscript for [meta.ai](https://www.meta.ai/) that captures your questions and the AI's answers live, shows them in a floating preview panel, and exports them to TXT, Markdown, HTML, PNG, PDF or JSON.
 
