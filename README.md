@@ -8,6 +8,8 @@ It handles more than plain text: attachments, AI-generated images and videos, we
 
 > This is an unofficial tool and is not affiliated with Meta.
 
+ <img width="1920" height="1078" alt="Zapis Meta AI" src="https://github.com/user-attachments/assets/79eac3f6-67a7-4a8f-9dc5-241ac21aca95" />
+
 ## Features
 
 - **Live capture** of questions (text, photos, video, file attachments) and answers, including answers that later disappear from the chat (marked with 🛡 as "rescued").
